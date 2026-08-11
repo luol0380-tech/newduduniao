@@ -4,17 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>渡渡鸟 · 妈妈哲学</title>
-  <meta name="description" content="渡渡鸟·妈妈哲学，成立于2015年，支持妈妈，连接家庭，陪伴孩子与青年在真实世界中成长。">
+  <meta name="description" content="妈妈哲学官方网站，支持妈妈，连接家庭，陪伴孩子与青年在真实世界中成长。">
   <meta property="og:title" content="渡渡鸟 · 妈妈哲学">
-  <meta property="og:description" content="支持妈妈，连接家庭，陪伴孩子与青年在真实世界中成长。">
+  <meta property="og:description" content="养育孩子需要一个村庄，支持父母需要一个群落。">
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <header class="site-header">
+<body class="home-v2">
+  <header class="site-header home-v2-header">
     <div class="nav">
       <a class="brand" href="index.html">
         <img class="brand-logo" src="logo.png" alt="渡渡鸟 logo">
@@ -23,156 +23,143 @@
       <button class="menu-toggle" aria-label="打开导航">≡</button>
       <nav class="nav-links" aria-label="主导航">
         <a class="active" href="index.html">首页</a>
-        <a href="about.html">关于/有关</a>
-        <a href="dodohub.html">青年中心</a>
-        <a href="dodoland.html">多多乐园</a>
-        <a href="dodogo.html">移动的村庄</a>
-        <a href="course.html">课程/培训</a>
-        <a href="nest.html">鸟窝</a>
-        <a href="contact.html">联系我们</a>
-        <a class="join-link" href="join.html">加入吧</a>
+        <a href="#theory">理论</a>
+        <a href="#practice">实践</a>
+        <a href="#knowledge">知识中心</a>
+        <a href="#about">关于我们</a>
+        <a href="#join">加入我们</a>
+        <a class="join-link" href="join.html">成为伙伴</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero" style="--hero-image: url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=2000&auto=format&fit=crop');">
-      <div class="hero-inner">
-        <div class="hero-copy reveal">
-          <span class="eyebrow">成立于 2015 年</span>
-          <h1>渡渡鸟<br>妈妈哲学</h1>
-          <p>支持妈妈，连接家庭，陪伴孩子与青年在真实世界中成长。</p>
-        </div>
-        <div class="hero-panel reveal">
-          <a class="hero-button hero-button--primary" href="#learn"><span>了解更多</span><i class="hero-arrow">↓</i></a>
-          <a class="hero-button hero-button--outline" href="join.html"><span>加入吧</span><i class="hero-arrow">→</i></a>
+    <section class="home-hero" style="--hero-image: url('assets/home-hero.jpg');">
+      <div class="home-hero__content reveal">
+        <span class="home-pill">妈妈哲学官方网站</span>
+        <h1>养育孩子需要一个村庄<br>支持父母需要一个群落</h1>
+        <p>在真实的生活中学习，在关系中成长，在共同体中创造未来。</p>
+        <div class="home-hero__actions">
+          <a class="home-btn home-btn--primary" href="#theory">了解更多 <span>→</span></a>
+          <a class="home-video" href="#knowledge" aria-label="播放视频了解妈妈哲学"><span>▶</span><b>播放视频</b><small>了解妈妈哲学</small></a>
         </div>
       </div>
     </section>
 
-    <section id="learn" class="section">
+    <section id="belief" class="home-belief section-lite">
+      <div class="home-section-title reveal">
+        <span></span>
+        <h2>核心理念</h2>
+        <span></span>
+        <p>一句话打动人，快速建立认知。</p>
+      </div>
+      <div class="belief-grid">
+        <article class="belief-card reveal"><div class="belief-icon">关系</div><h3>关系</h3><p>是教育的起点</p></article>
+        <article class="belief-card reveal"><div class="belief-icon">自然</div><h3>自然</h3><p>是最好的课堂</p></article>
+        <article class="belief-card reveal"><div class="belief-icon">共生</div><h3>共同体</h3><p>是成长的土壤</p></article>
+        <article class="belief-card reveal"><div class="belief-icon">真实</div><h3>真实</h3><p>是生命的力量</p></article>
+        <article class="belief-card reveal"><div class="belief-icon">成长</div><h3>成长</h3><p>是彼此的滋养</p></article>
+      </div>
+    </section>
+
+
+    <section id="theory" class="theory-system section-lite">
+      <div class="home-section-title reveal">
+        <span></span>
+        <h2>我们的理论</h2>
+        <span></span>
+        <p>妈妈哲学的六大母词根 · 构建新时代家学体系</p>
+      </div>
+      <div class="theory-roots reveal">
+          <a class="theory-root-card" href="theory.html#mother-philosophy"><span class="theory-root-icon">✦</span><b>妈妈哲学</b><small>弹性的哲学，面向AI时代的家学创新体系</small><i>→</i></a>
+          <a class="theory-root-card" href="theory.html#innovation-family-learning"><span class="theory-root-icon">▤</span><b>创新家学</b><small>新时代家学体系，融合东方智慧与现代科学</small><i>→</i></a>
+          <a class="theory-root-card" href="theory.html#family-learning"><span class="theory-root-icon">♧</span><b>家学</b><small>家庭的文化传承，教育方式的沉淀与延续</small><i>→</i></a>
+          <a class="theory-root-card" href="theory.html#community"><span class="theory-root-icon">⌘</span><b>共同体</b><small>一群人，一条心，一起成长的力量</small><i>→</i></a>
+          <a class="theory-root-card" href="theory.html#village"><span class="theory-root-icon">⌁</span><b>村庄</b><small>真实生活中的学习场域与成长生态</small><i>→</i></a>
+          <a class="theory-root-card" href="theory.html#dodo-bird"><span class="theory-root-icon">◔</span><b>渡渡鸟</b><small>象征温暖与陪伴，连接每一个家庭与时代</small><i>→</i></a>
+      </div>
+    </section>
+
+    <section id="practice" class="practice-system section-lite section-forest">
+      <div class="home-section-title reveal">
+        <span></span>
+        <h2>我们的实践体系</h2>
+        <span></span>
+        <p>从家庭到世界，从生活到未来</p>
+      </div>
+      <div class="practice-grid">
+        <a class="practice-card reveal" href="course.html" style="--card-image: url('assets/family-practice.jpg');">
+          <div><h3>家庭实践</h3><p>家庭教育 · 知行生 · 陪伴者</p></div><span>→</span>
+        </a>
+        <a class="practice-card reveal" href="dodogo.html" style="--card-image: url('assets/village-practice.jpg');">
+          <div><h3>村庄实践</h3><p>移动的村庄 · 在城市自然中行走</p></div><span>→</span>
+        </a>
+        <a class="practice-card reveal" href="dodoland.html" style="--card-image: url('assets/innovation-camp.jpg');">
+          <div><h3>创新营地</h3><p>天空营 · 河流营 · 满天营 · 主题营</p></div><span>→</span>
+        </a>
+        <a class="practice-card reveal" href="dodohub.html" style="--card-image: url('assets/about-join.jpg');">
+          <div><h3>青年实践</h3><p>支持青年 · 成为创造者</p></div><span>→</span>
+        </a>
+        <a class="practice-card reveal" href="nest.html" style="--card-image: url('assets/teaching-practice.jpg');">
+          <div><h3>教习实践</h3><p>成为教习师 · 共同成长</p></div><span>→</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="knowledge" class="content-recommend section-lite">
+      <div class="home-section-title reveal">
+        <span></span>
+        <h2>最新内容推荐</h2>
+        <span></span>
+      </div>
+      <div class="content-topline reveal"><a href="nest.html">查看更多 →</a></div>
+      <div class="content-grid">
+        <a class="content-card reveal" href="dodogo.html"><img src="assets/village-practice.jpg" alt="家庭在湖边行走"><div><h3>在朝阳公园，一起重建我们的村庄</h3><p>村庄故事</p></div></a>
+        <a class="content-card reveal" href="course.html"><img src="assets/theory-knowledge.jpg" alt="共创讨论"><div><h3>什么是创新家学？</h3><p>理论文章</p></div></a>
+        <a class="content-card reveal" href="about.html"><img src="assets/teaching-practice.jpg" alt="孩子手中幼苗"><div><h3>每一个家庭，都是一所学校</h3><p>家长成长</p></div></a>
+      </div>
+    </section>
+
+    <section id="join" class="join-band section-lite">
+      <div class="home-section-title reveal">
+        <span></span>
+        <h2>一起加入妈妈哲学</h2>
+        <span></span>
+        <p>在这里，每个人都能找到属于自己的位置</p>
+      </div>
+      <div class="join-panel reveal">
+        <a href="course.html"><strong>参加课程</strong><small>开启学习之旅</small></a>
+        <a href="dodogo.html"><strong>参与村庄</strong><small>每周一场行走</small></a>
+        <a href="nest.html"><strong>成为教习师</strong><small>成长即助他人</small></a>
+        <a href="contact.html"><strong>合作共建</strong><small>一起创造价值</small></a>
+        <a href="join.html" class="qr-card"><strong>关注公众号</strong><small>获取最新信息</small></a>
+      </div>
+    </section>
+
+    <section id="about" class="home-about section-lite">
       <div class="container split">
         <div class="reveal">
-          <div class="kicker">创立于 2015 年</div>
-          <h2>用真实行动<br>支持每一个家庭</h2>
-          <div class="stats-list">
-            <p><strong>成立于 2015 年</strong><br>致力于支持个人终身成长，并帮助家庭建立自己的教育方式。</p>
-            <p><strong>影响 300 万+家庭</strong><br>通过课程、营地、社群、公益徒步与青年支持空间，连接妈妈、孩子、家庭与青年。</p>
-            <p><strong>帮助 1 亿个家庭建立家学</strong><br>让教育从外部标准回到真实生活，成为每个家庭可以持续生成的关系与行动方式。</p>
-          </div>
+          <div class="kicker">关于我们</div>
+          <h2>始于 2015 年<br>做有温度的群落实践者</h2>
         </div>
-        <div class="quote-stack reveal">
-          <blockquote>支持一位妈妈，<br>需要一个群落。</blockquote>
-          <blockquote>养育一个孩子，<br>需要一个村庄。</blockquote>
-          <blockquote>支持一名青年，<br>需要一个青年中心。</blockquote>
-        </div>
-      </div>
-    </section>
-
-    <section class="section alt">
-      <div class="container">
-        <div class="section-head reveal">
-          <div class="kicker">成长生态</div>
-          <h2>渡渡鸟的成长生态</h2>
-          <p class="lead">这里既有课程，也有营地；既有读书会，也有亲子徒步；既有妈妈的支持群落，也有青年成长的支持中心。</p>
-        </div>
-        <div class="card-grid five">
-          <a class="card reveal" href="dodohub.html">
-            <span class="card-icon">🌱</span>
-            <span class="meta">青年中心</span>
-            <h3>支持青年成长的支持中心</h3>
-            <p>让年轻人进入真实项目、真实社区与真实问题，在实践中建立方向感。</p>
-          </a>
-          <a class="card reveal" href="dodoland.html">
-            <span class="card-icon">🌿</span>
-            <span class="meta">多多乐园</span>
-            <h3>多多乐园</h3>
-            <p>父母和孩子一起成为同学，在自然、人文、文化与科技中共同成长。</p>
-          </a>
-          <a class="card reveal" href="dodogo.html">
-            <span class="card-icon">🚶</span>
-            <span class="meta">移动的村庄</span>
-            <h3>移动的村庄</h3>
-            <p>公益亲子徒步，通过行走、游戏、对话和混龄陪伴连接家庭与社区。</p>
-          </a>
-          <a class="card reveal" href="course.html">
-            <span class="card-icon">📖</span>
-            <span class="meta">课程/培训</span>
-            <h3>课程/培训</h3>
-            <p>在知行中建立自己的家学，把学习转化为真实生活中的行动能力。</p>
-          </a>
-          <a class="card reveal" href="nest.html">
-            <span class="card-icon">🪺</span>
-            <span class="meta">Nest · 鸟窝</span>
-            <h3>鸟窝</h3>
-            <p>妈妈哲学读书会与小主题研讨空间，一起阅读、分享和获得支持。</p>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section dark">
-      <div class="container">
-        <div class="section-head reveal">
-          <div class="kicker">行动成果</div>
-          <h2>被真实行动连接起来的家庭</h2>
-        </div>
-        <div class="metric-grid reveal">
-          <div class="metric">
-            <strong data-count="100000" data-suffix="万+">10万+</strong>
-            <span>鸟窝人次</span>
-          </div>
-          <div class="metric">
-            <strong data-count="160000" data-suffix="万+">16万+</strong>
-            <span>移动的村庄公里数</span>
-          </div>
-          <div class="metric">
-            <strong data-count="2000" data-suffix="+">2000+</strong>
-            <span>知行生数量</span>
-          </div>
-          <div class="metric">
-            <strong data-count="2500000" data-suffix="万+">250万+</strong>
-            <span>影响家庭数量</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta">
-      <div class="container reveal">
-        <div class="kicker">真实相遇</div>
-        <h2>让我们在真实世界里相遇</h2>
-        <p class="lead">无论你是一位父母、一名青年、一位教育工作者，还是希望参与公益与社区行动的伙伴，都欢迎来到渡渡鸟。</p>
-        <div class="button-row">
-          <a class="button primary" href="join.html">加入我们</a>
-          <a class="button secondary" href="contact.html">联系我们</a>
+        <div class="reveal">
+          <p class="lead">妈妈哲学关注每一个家庭在真实生活中的成长。我们通过理论、实践、知识中心与共同体行动，陪伴父母、孩子和青年重新连接自然、关系与未来。</p>
+          <div class="button-row button-row-left"><a class="button primary" href="about.html">了解我们</a><a class="button dark-secondary" href="contact.html">联系我们</a></div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer home-footer">
     <div class="footer-inner">
       <div class="footer-brand">
-        <span class="footer-mark">渡</span>
-        <div>
-          <strong>渡渡鸟 · 妈妈哲学</strong>
-          <p>成立于 2015 年 · 支持妈妈，连接家庭</p>
-        </div>
+        <img class="footer-logo" src="logo.png" alt="渡渡鸟 logo">
+        <div><strong>妈妈哲学</strong><p>始于 2015 年 · 做有温度的群落实践者</p></div>
       </div>
       <nav class="footer-links" aria-label="页脚导航">
-        <a href="about.html">关于我们</a>
-        <a href="dodohub.html">青年中心</a>
-        <a href="dodoland.html">多多乐园</a>
-        <a href="dodogo.html">移动的村庄</a>
-        <a href="course.html">课程/培训</a>
-        <a href="nest.html">鸟窝</a>
-        <a href="contact.html">联系我们</a>
+        <a href="#theory">理论</a><a href="#practice">实践</a><a href="#knowledge">知识中心</a><a href="about.html">关于我们</a><a href="join.html">加入我们</a>
       </nav>
-      <div class="footer-social">
-        <span>微信公众号：渡渡鸟妈妈哲学</span>
-        <span>© 2015–2025 渡渡鸟 · 妈妈哲学</span>
-      </div>
+      <div class="footer-social"><span>微信公众号：渡渡鸟妈妈哲学</span><span>© 妈妈哲学 2017-2026</span></div>
     </div>
   </footer>
   <script src="site.js"></script>
